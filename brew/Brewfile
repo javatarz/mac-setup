@@ -45,8 +45,6 @@ brew "cairo"
 brew "graphite2"
 # OpenType text shaping engine
 brew "harfbuzz"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@76"
 # TIFF library and utilities
 brew "libtiff"
 # Remove large files or passwords from Git history like git-filter-branch
@@ -137,6 +135,8 @@ brew "grep"
 brew "helm"
 # Improved top (interactive process viewer)
 brew "htop"
+# C/C++ and Java libraries for Unicode and globalization
+brew "icu4c@76"
 # Manage your Java environment
 brew "jenv"
 # Interactive JSON filter using jq
@@ -297,8 +297,8 @@ mas "Meeter", id: 1510445899
 mas "Microsoft PowerPoint", id: 462062816
 mas "Numbers", id: 361304891
 mas "Numbers", id: 409203825
-mas "Pages", id: 361309726
 mas "Pages", id: 409201541
+mas "Pages", id: 361309726
 mas "Pixelmator Pro", id: 1289583905
 mas "Toggl Track", id: 1291898086
 mas "Xcode", id: 497799835
@@ -313,7 +313,6 @@ go "cmd/go"
 go "cmd/gofmt"
 uv "bodha"
 uv "casparser"
-uv "claude-monitor"
 uv "skillspector", source: "git+https://github.com/NVIDIA/skillspector.git"
 npm "@wordpress/env"
 npm "corepack"
