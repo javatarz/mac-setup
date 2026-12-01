@@ -249,15 +249,25 @@ cask "daisydisk"
 cask "firefox"
 # Screen colour temperature controller
 cask "flux-app"
+# Venetian serif typeface for Latin, Greek and Cyrillic
 cask "font-alegreya"
+# Humanist sans serif typeface for Latin, Greek and Cyrillic
 cask "font-alegreya-sans"
+# Humanist sans serif typeface with small capitals
 cask "font-alegreya-sans-sc"
+# Old-style serif typeface for Latin, Greek and Cyrillic
 cask "font-eb-garamond"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Humanist sans serif typeface for Latin, Greek and Cyrillic
 cask "font-open-sans"
+# Font of status line separators and symbols for Powerline
 cask "font-powerline-symbols"
+# Monospaced Adobe typeface designed for coding
 cask "font-source-code-pro"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -297,8 +307,8 @@ mas "Meeter", id: 1510445899
 mas "Microsoft PowerPoint", id: 462062816
 mas "Numbers", id: 361304891
 mas "Numbers", id: 409203825
-mas "Pages", id: 409201541
 mas "Pages", id: 361309726
+mas "Pages", id: 409201541
 mas "Pixelmator Pro", id: 1289583905
 mas "Toggl Track", id: 1291898086
 mas "Xcode", id: 497799835
