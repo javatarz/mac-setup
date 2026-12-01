@@ -1,18 +1,9 @@
 tap "alajmo/mani"
-tap "gastownhall/beads", "https://github.com/gastownhall/homebrew-beads.git", trusted: { formulae: ["beads"] }
 tap "theopenco/tap"
-# Search tool like grep, but optimized for programmers
-brew "ack"
 # GNU multiple precision arithmetic library
 brew "gmp"
 # Static checker for GitHub Actions workflow files
 brew "actionlint"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
-# Powerful, clean, object-oriented scripting language
-brew "ruby"
-# Text processor and publishing toolchain for AsciiDoc
-brew "asciidoctor"
 # Automatic configure script builder
 brew "autoconf"
 # Shell extension to jump to frequently used directories
@@ -25,16 +16,10 @@ brew "autossh"
 brew "lz4"
 # Official Amazon AWS command-line interface
 brew "awscli"
-# Developer CLI that provides commands for working with Azure resources
-brew "azure-dev"
 # Bourne-Again SHell, a UNIX command interpreter
 brew "bash"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
-# Git for Data
-brew "dolt"
-# Memory upgrade for your coding agent
-brew "beads"
 # Core application library for C
 brew "glib"
 # Real-time data compression library
@@ -49,14 +34,6 @@ brew "harfbuzz"
 brew "libtiff"
 # Remove large files or passwords from Git history like git-filter-branch
 brew "bfg"
-# Get/set bluetooth power and discoverable state
-brew "blueutil"
-# GNU compiler collection
-brew "gcc"
-# LLVM's OpenMP runtime library
-brew "libomp"
-# Mixed integer linear programming solver
-brew "cbc"
 # Ruby environment tool
 brew "chruby"
 # Linux virtual machines
@@ -65,8 +42,6 @@ brew "lima"
 brew "colima"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
-# Suite of command-line tools for converting to and working with CSV
-brew "csvkit"
 # Diff that understands syntax
 brew "difftastic"
 # Load/unload environment variables based on $PWD
@@ -77,8 +52,6 @@ brew "docker"
 brew "docker-buildx"
 # Isolated development environments using Docker
 brew "docker-compose"
-# Docker Credential Helper for Amazon ECR
-brew "docker-credential-helper-ecr"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
 # Play, record, convert, and stream select audio and video codecs
@@ -89,6 +62,8 @@ brew "fish"
 brew "fribidi"
 # Command-line fuzzy finder written in Go
 brew "fzf"
+# GNU compiler collection
+brew "gcc"
 # Graphics library to dynamically manipulate images
 brew "gd"
 # Toolkit for image loading and pixel buffer manipulation
@@ -111,8 +86,6 @@ brew "git-sizer"
 brew "gitleaks"
 # Open-source GitLab command-line tool
 brew "glab"
-# Command-line option parsing utility
-brew "gnu-getopt"
 # International domain name library (IDNA2008, Punycode and TR46)
 brew "libidn2"
 # GNU Transport Layer Security (TLS) Library
@@ -131,12 +104,8 @@ brew "libtool"
 brew "graphviz"
 # GNU grep, egrep and fgrep
 brew "grep"
-# Kubernetes package manager
-brew "helm"
 # Improved top (interactive process viewer)
 brew "htop"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@76"
 # Manage your Java environment
 brew "jenv"
 # Interactive JSON filter using jq
@@ -145,64 +114,34 @@ brew "jnv"
 brew "jq"
 # Handy way to save and run project-specific commands
 brew "just"
-# Little helper to run CNCF's k3s in Docker
-brew "k3d"
-# Modern load testing tool, using Go and JavaScript
-brew "k6"
-# Kubernetes command-line interface
-brew "kubernetes-cli"
-# Lazier way to manage everything docker
-brew "lazydocker"
-# Simple terminal UI for git commands
-brew "lazygit"
-# GNOME XML library
-brew "libxml2"
-# Generic machine emulator and virtualizer
-brew "qemu"
-# Additional guest agents for Lima
-brew "lima-additional-guestagents"
-# Just-In-Time Compiler (JIT) for the Lua programming language
-brew "luajit"
+# LLVM's OpenMP runtime library
+brew "libomp"
 # Mac App Store command-line interface
 brew "mas"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
-# 7-Zip (high compression file archiver) implementation
-brew "p7zip"
-# Highly capable, feature-rich programming language
-brew "perl"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Pinentry for GPG on Mac
 brew "pinentry-mac"
 # Package compiler and linker metadata toolkit
 brew "pkgconf"
-# PDF rendering library (based on the xpdf-3.0 code base)
-brew "poppler"
 # Framework for managing multi-language pre-commit hooks
 brew "pre-commit"
 # Python version management
 brew "pyenv"
 # Pyenv plugin to manage virtualenv
 brew "pyenv-virtualenv"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.11"
+# Generic machine emulator and virtualizer
+brew "qemu"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # CLI proxy to minimize LLM token consumption
 brew "rtk"
-# Command-line tool for the Amazon S3 service
-brew "s3cmd"
-# SOcket CAT: netcat on steroids
-brew "socat"
-# Proxy server that works as a poor man's VPN
-brew "sshuttle"
-# Version control system designed to be a better CVS
-brew "subversion"
+# Powerful, clean, object-oriented scripting language
+brew "ruby"
 # Change macOS audio source from the command-line
 brew "switchaudio-osx"
-# User interface to the TELNET protocol
-brew "telnet"
-# Send macOS User Notifications from the command-line
-brew "terminal-notifier"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
 # Extremely fast Python package installer and resolver, written in Rust
@@ -215,8 +154,6 @@ brew "viddy"
 brew "vim"
 # Internet file retriever
 brew "wget"
-# Tools for the WireGuard secure network tunnel
-brew "wireguard-tools"
 # Linter for YAML files
 brew "yamllint"
 # JavaScript package manager
@@ -245,8 +182,6 @@ cask "caffeine"
 cask "daisydisk"
 # Web browser
 cask "firefox"
-# Screen colour temperature controller
-cask "flux-app"
 # Venetian serif typeface for Latin, Greek and Cyrillic
 cask "font-alegreya"
 # Humanist sans serif typeface for Latin, Greek and Cyrillic
@@ -267,8 +202,6 @@ cask "font-open-sans"
 cask "font-powerline-symbols"
 # Monospaced Adobe typeface designed for coding
 cask "font-source-code-pro"
-# Set of tools to manage resources and applications hosted on Google Cloud
-cask "gcloud-cli"
 # Web browser
 cask "google-chrome"
 # System monitoring app
@@ -300,15 +233,11 @@ cask "zoom"
 mas "Dato", id: 1470584107
 mas "iMovie", id: 408981434
 mas "Keynote", id: 361285480
-mas "Keynote", id: 409183694
 mas "Meeter", id: 1510445899
 mas "Microsoft PowerPoint", id: 462062816
 mas "Numbers", id: 361304891
-mas "Numbers", id: 409203825
 mas "Pages", id: 361309726
-mas "Pages", id: 409201541
 mas "Pixelmator Pro", id: 1289583905
-mas "Toggl Track", id: 1291898086
 mas "Xcode", id: 497799835
 vscode "asciidoctor.asciidoctor-vscode"
 vscode "k--kato.intellij-idea-keybindings"
