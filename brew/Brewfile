@@ -233,8 +233,6 @@ cask "1password"
 cask "1password-cli"
 # Application launcher and productivity software
 cask "alfred"
-# Chromium based browser
-cask "arc"
 # Chromium-based web browser with a vertical tab sidebar
 cask "ardia"
 # Securely stores and accesses AWS credentials in a development environment
