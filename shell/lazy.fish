@@ -43,7 +43,7 @@ function coffee
         git -C $mac_setup_repo commit -m "Updated brewfile on $hostname"
         git -C $mac_setup_repo push
     else
-        echo ">Brewfile unchanged, skipping commit"
+        echo "> Brewfile unchanged, skipping commit"
     end
 end
 
