@@ -218,6 +218,15 @@ else
   report_failure "claude command NOT found."
 fi
 
+PLUGINS_LIST="$(claude plugin list 2>/dev/null || true)"
+for plugin in sound-like-a-human herdr; do
+  if echo "$PLUGINS_LIST" | grep -q "$plugin@javatarz-skills"; then
+    report_success "Claude plugin $plugin@javatarz-skills is installed."
+  else
+    report_failure "Claude plugin $plugin@javatarz-skills is NOT installed. Run: claude/install.sh"
+  fi
+done
+
 if [ -L "$HOME/.claude/statusline.sh" ]; then
   report_success "~/.claude/statusline.sh is a symlink."
 else

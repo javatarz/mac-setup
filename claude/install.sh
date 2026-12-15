@@ -10,6 +10,9 @@ echo "> Setting up Claude Code"
 echo ">> Installing Claude Code"
 curl -fsSL https://claude.ai/install.sh | bash
 
+# The installer puts claude in ~/.local/bin, which may not be on PATH yet in this shell
+export PATH="$HOME/.local/bin:$PATH"
+
 # Create ~/.claude directory if it doesn't exist
 mkdir -p ~/.claude
 
@@ -27,11 +30,11 @@ rm -rf ~/.claude/skills
 ln -sf "$pos/skills" ~/.claude/skills
 
 # Skills that also run in Claude Desktop come from the javatarz/claude-skills marketplace.
-# Re-running is safe: both commands succeed or report "already" when set up.
+# Failures stop the script (set -e) instead of silently skipping the plugins.
 echo ">> Installing plugins from javatarz/claude-skills"
-claude plugin marketplace add javatarz/claude-skills || true
-claude plugin install sound-like-a-human@javatarz-skills || true
-claude plugin install herdr@javatarz-skills || true
+claude plugin marketplace add javatarz/claude-skills
+claude plugin install sound-like-a-human@javatarz-skills
+claude plugin install herdr@javatarz-skills
 
 echo ">> Claude Code setup complete"
 echo "   Note: Claude Desktop chat/Cowork: add the marketplace once in Customize > Plugins (javatarz/claude-skills)"
