@@ -1,2 +1,0 @@
-# Vale writes its own state here when asked to sync. The skill never syncs: packages are vendored by vendor.sh.
-styles/.vale-config/
